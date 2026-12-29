@@ -1,7 +1,13 @@
 # Forensic Sketch Generator
 
-This project compares a sketch with photographs and shows which photo looks most similar. The similarity score measures visual resemblance and cannot confirm a person's identity.
+This team project compares an existing sketch with photographs to find the closest visual match.
 
-**Team:** Samik Bhatia, Rohit Yadav and Vaishnavi Sharma
+![Forensic Sketch Generator illustration](docs/project-overview.svg)
 
-To try it, download the project files, open the Python notebook in Jupyter and update the file paths to point to your images.
+## What the result means
+
+The program gives each comparison a similarity score. A reviewer can use the highest score to decide which photograph to examine first.
+
+A resemblance score cannot establish identity. The illustration uses fictional examples.
+
+**Tools:** Python and Jupyter Notebook.
