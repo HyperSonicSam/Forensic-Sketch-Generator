@@ -1,3 +1,7 @@
-# Forensic-Sketch-Generator
-## By Team Members- Samik Bhatia, Rohit Yadav and Vaishnavi Sharma
-This project checks the similarity index of two images (Sketch and Photo), and gives the best match. Download the files and Jupyter Notebook python code, and change the file location in the python code accordingly.
+# Forensic Sketch Generator
+
+This project compares a sketch with photographs and shows which photo looks most similar. The similarity score measures visual resemblance and cannot confirm a person's identity.
+
+**Team:** Samik Bhatia, Rohit Yadav and Vaishnavi Sharma
+
+To try it, download the project files, open the Python notebook in Jupyter and update the file paths to point to your images.
